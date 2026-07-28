@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WB Акции Planner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>WB Акции Planner</h1>
+
+<div class="cards">
+<div>Товары<br><b id="productsCount">0</b></div>
+<div>Участвовать<br><b id="joinCount">0</b></div>
+<div>Исключить<br><b id="skipCount">0</b></div>
+</div>
+
+<input type="file" id="fileInput" accept=".xlsx,.csv">
+
+<button onclick="calculatePlan()">Рассчитать план</button>
+<button onclick="exportExcel()">Скачать Excel</button>
+
+<table>
+<thead>
+<tr>
+<th>Артикул</th>
+<th>Товар</th>
+<th>Акция</th>
+<th>Скидка</th>
+<th>Цена</th>
+<th>Минимальная цена</th>
+<th>Решение</th>
+</tr>
+</thead>
+<tbody id="tableBody"></tbody>
+</table>
+</div>
+
+<script src="js/calculator.js"></script>
+<script src="js/excel-import.js"></script>
+<script src="js/excel-export.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
